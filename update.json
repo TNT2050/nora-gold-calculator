@@ -1,6 +1,6 @@
 {
-  "version": "1.28",
-  "notes": "نسخه ۱.۲۸: یکسان‌سازی ضخامت و به‌روزرسانی اندازه فونت فیلدهای چاپ؛ حذف لکه سفید «گرم»؛ حفظ تصویر فعلی فاکتور.",
+  "version": "1.29",
+  "notes": "نسخه ۱.۲۹: نمایش ارقام مبلغ، وزن، تاریخ، شماره فاکتور و تلفن به انگلیسی؛ حفظ مبلغ به حروف فارسی.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
