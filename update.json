@@ -1,6 +1,6 @@
 {
-  "version": "1.24",
-  "notes": "نسخه ۱.۲۴: تنظیم جایگاه ستون عیار در قالب فاکتور و حفظ پس‌زمینه باکیفیت فاکتور؛ اصلاحات چاپ.",
+  "version": "1.25",
+  "notes": "نسخه ۱.۲۵: استفاده از قالب تصویری invoice_8k.jpg در چاپ فاکتور مغازه؛ شماره فاکتور به‌صورت پیش‌فرض خالی است و فقط مقدار واردشده چاپ می‌شود.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
