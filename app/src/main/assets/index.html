@@ -74,14 +74,23 @@ E("shopPrint").onclick=()=>{let a=data();if(!a.lines.some(x=>x.w>0&&x.p>0)){E("s
 .paper{position:relative;width:100%;height:auto;aspect-ratio:1000/752;overflow:hidden;font-family:Tahoma,Arial,sans-serif}
 .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
 .field{position:absolute;color:#111;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;overflow:hidden;font-size:2.2vw}
-.number{top:16%;left:9.5%;width:16%;height:4.5%}.date{top:15.5%;left:45%;width:17%;height:4.5%}
-.buyer{top:23.5%;left:52%;width:16%;height:3.5%}.phone{top:23.5%;left:29.5%;width:13.5%;height:3.5%;overflow:visible;justify-content:flex-end;padding-right:1%}
-.row{position:absolute;height:5.1%;font-size:1.8vw}.desc{left:43.5%;width:27.5%}.ayar{left:40.8%;width:10%}.weight{left:34.5%;width:8%}.wage{left:27%;width:7.5%}.total{left:9%;width:18%}
-.r1{top:36.8%}.r2{top:44.2%}.r3{top:51.1%}.r4{top:57.8%}.r5{top:64.8%}.r6{top:71.6%}
-.grand{top:82.2%;left:10.5%;width:15%;height:4.2%}.taxnote{top:76.6%;left:26.5%;width:18%;height:3.6%;background:#fff}
-.perg{top:23.5%;left:9.5%;width:10%;height:3.5%;justify-content:flex-start;overflow:visible}.words{display:block;top:81.6%;left:38.5%;width:21%;height:5.2%;text-align:right;white-space:normal;line-height:1;overflow:visible}
-.unitg{top:33.4%;left:41%;width:5%;height:2.8%;background:#fff;justify-content:center}
-@media print{.paper{width:210mm;height:157.9mm;aspect-ratio:1000/752}.field{font-size:13pt;font-weight:800}.phone{font-size:10pt}.row{font-size:12pt;font-weight:800}.grand{font-size:14pt;font-weight:800}.taxnote{font-size:12pt;font-weight:800;width:18%}.perg{font-size:10pt;font-weight:800}.words{font-size:7pt;font-weight:800}.weight,.ayar{font-size:14pt;font-weight:800}.unitg{font-size:7pt;font-weight:800}}
+.number{top:12.3%;left:6.5%;width:14%;height:4.2%}
+.date{top:12%;left:39.5%;width:14%;height:4.2%}
+.perg{top:19.9%;left:6.2%;width:9.5%;height:3.4%;justify-content:flex-start;overflow:visible}
+.phone{top:19.9%;left:25.5%;width:10%;height:3.4%;overflow:visible}
+.buyer{top:19.9%;left:41.5%;width:16.5%;height:3.4%}
+.row{position:absolute;height:5.1%;font-size:1.8vw}
+.r1{top:32.9%}
+.total{left:5.5%;width:17%}
+.wage{left:22.6%;width:7.6%;text-align:center}
+.weight{left:30.8%;width:8.2%;text-align:center}
+.ayar{left:39.6%;width:5.6%;text-align:center}
+.desc{left:46%;width:16%}
+.unitg{top:29.7%;left:34.9%;width:4.4%;height:2.2%;background:#fff;justify-content:center}
+.taxnote{top:69.6%;left:22.2%;width:7.9%;height:3.3%;background:#fff}
+.grand{top:74.5%;left:6.5%;width:14%;height:4.2%}
+.words{display:block;top:73.8%;left:32.5%;width:19.5%;height:5%;text-align:right;white-space:normal;line-height:1;overflow:visible}
+@media print{.paper{width:210mm;height:157.9mm;aspect-ratio:1000/752}.field{font-size:13pt;font-weight:800}.phone{font-size:10pt}.perg{font-size:10pt;font-weight:800}.buyer{font-size:12pt;font-weight:800}.row{font-size:12pt;font-weight:800}.weight,.ayar{font-size:14pt;font-weight:800}.grand{font-size:14pt;font-weight:800}.taxnote{font-size:8pt;font-weight:800}.words{font-size:7pt;font-weight:800}.unitg{font-size:7pt;font-weight:800}}
 </style></head><body><main class="paper"><img class="bg" src="invoice_8k.jpg"><div class="field number">${esc(a.no)}</div><div class="field date">${esc(jalaliDate(a.date))}</div><div class="field buyer">${esc(a.customer)}</div><div class="field phone">${esc(a.phone)}</div>
 ${a.lines.slice(0,6).map((x,i)=>{let raw=x.w*x.p*x.k/750,wa=raw*x.a/100,pr=(raw+wa)*x.b/100,tx=(wa+pr)*x.c/100,base=raw+wa+pr+tx,dc=x.discountMode==="amount"?Math.min(Math.max(0,x.d),base):base*Math.max(0,x.d)/100,total=base-dc;let r="r"+(i+1);return '<div class="row desc '+r+'">'+esc(x.name)+'</div><div class="row ayar '+r+'">'+esc(x.k||"")+'</div><div class="row weight '+r+'">'+(x.w?fa(x.w):"")+'</div><div class="row wage '+r+'">'+(x.a?fa(x.a)+"٪":"")+'</div><div class="row total '+r+'">'+(total?fa(Math.round(total)):"")+'</div>'}).join("")}
 <div class="field grand">${fa(Math.round(a.total))}</div><div class="field taxnote">مالیات ${a.lines[0]?.c??10}٪</div><div class="field perg">${fa(Math.round(a.lines[0]?.p??0))}</div><div class="field words">${faWords(Math.round(a.total))} تومان</div><div class="field unitg">گرم</div></main></body></html>`;if(window.NoraAndroid&&typeof window.NoraAndroid.printInvoice==="function"){E("shopToast").textContent="در حال آماده‌سازی چاپ / PDF…";window.NoraAndroid.printInvoice(doc)}else{E("shopToast").textContent="چاپ مستقیم در این نسخه پشتیبانی نمی‌شود؛ برنامه را به‌روزرسانی کنید"}};let l=JSON.parse(localStorage.getItem("noraShopInvoices")||"[]");if(l.length)E("shopHistory").textContent=l.slice(0,10).map(x=>"شماره "+x.no+" | "+(x.customer||"بدون نام")+" | "+m(x.total)).join(" — ");})();
