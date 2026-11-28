@@ -1,6 +1,6 @@
 {
-  "version": "1.10",
-  "notes": "نسخه ۱.۱۰: اصلاح پل ارتباطی نسخه اندروید و آماده‌سازی به‌روزرسانی؛ اصلاحات چاپ فاکتور در حال پیگیری است.",
+  "version": "1.11",
+  "notes": "نسخه ۱.۱۱: اصلاح مسیر بررسی نسخه و پیام وضعیت چاپ فاکتور. چاپ/PDF همچنان نیازمند تست روی گوشی است.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
