@@ -1,6 +1,6 @@
 {
-  "version": "1.22",
-  "notes": "نسخه ۱.۲۲: انتقال مبلغ به حروف به روبه‌روی برچسب جمع کل، تنظیم موقعیت متن داخل همان ردیف و کاهش فونت چاپ به ۷ پوینت.",
+  "version": "1.23",
+  "notes": "نسخه ۱.۲۳: اصلاح به‌روزرسانی داخل برنامه؛ اتصال نسخه نصب‌شده، دریافت فایل APK، اعلان دانلود و باز کردن نصب‌کننده اندروید.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
