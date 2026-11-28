@@ -29,3 +29,5 @@ android {
         }
     }
 }
+
+// v1.29 English-digit invoice output
