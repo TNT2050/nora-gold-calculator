@@ -192,7 +192,7 @@ public class MainActivity extends Activity {
         if (webView != null) {
             String safe = message.replace("\\", "\\\\").replace("'", "\\'");
             webView.post(() -> webView.evaluateJavascript(
-                "(()=>{const s=document.getElementById('updateStatus');if(s)s.textContent='" + safe + "';})()", null));
+                "(()=>{const s=document.getElementById('updateStatus');if(s)s.textContent='" + safe + "';const p=document.getElementById('shopToast');if(p)p.textContent='" + safe + "';})()", null));
         }
     }
 
