@@ -1,6 +1,6 @@
 {
-  "version": "1.25",
-  "notes": "نسخه ۱.۲۵: استفاده از قالب تصویری invoice_8k.jpg در چاپ فاکتور مغازه؛ شماره فاکتور به‌صورت پیش‌فرض خالی است و فقط مقدار واردشده چاپ می‌شود.",
+  "version": "1.26",
+  "notes": "نسخه ۱.۲۶: تنظیم قالب چاپ با CSS نسخه ۹ روی تصویر فعلی فاکتور؛ اصلاح موقعیت فیلدهای چاپ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
