@@ -1,6 +1,6 @@
 {
-  "version": "1.19",
-  "notes": "نسخه ۱.۱۹: اصلاح موقعیت فیلدهای فاکتور اصلی، تنظیم مبلغ کل و یادداشت مالیات، بهبود نمایش تلفن و اصلاح اندازه فونت چاپ.",
+  "version": "1.20",
+  "notes": "نسخه ۱.۲۰: افزودن مبلغ کل به حروف فارسی، نمایش قیمت تابلو هر گرم در فاکتور، تنظیم فونت وزن و عیار و بهبود قالب چاپ/PDF.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
