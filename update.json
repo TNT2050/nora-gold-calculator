@@ -1,6 +1,6 @@
 {
-  "version": "1.12",
-  "notes": "نسخه ۱.۱۲: اصلاح و بهبود مسیر چاپ فاکتور نورا گلد؛ برای چاپ/PDF نیازمند تست روی گوشی.",
+  "version": "1.14",
+  "notes": "نسخه ۱.۱۴: بهبود بارگذاری و چیدمان فاکتور اصلی پیش از ارسال به سرویس چاپ اندروید.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
