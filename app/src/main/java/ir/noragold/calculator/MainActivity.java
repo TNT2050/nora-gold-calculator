@@ -212,7 +212,7 @@ public class MainActivity extends Activity {
     @Override protected void onDestroy() {
         if (receiverRegistered) { try { unregisterReceiver(downloadReceiver); } catch (Exception ignored) {} }
         if (webView != null) webView.destroy();
-        if (printWebView != null) { if (rootLayout != null) rootLayout.removeView(printWebView); printWebView.destroy();
+        if (printWebView != null) { if (rootLayout != null) rootLayout.removeView(printWebView); printWebView.destroy(); printWebView = null; }
         super.onDestroy();
     }
 
