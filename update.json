@@ -1,6 +1,6 @@
 {
-  "version": "1.26",
-  "notes": "نسخه ۱.۲۶: تنظیم قالب چاپ با CSS نسخه ۹ روی تصویر فعلی فاکتور؛ اصلاح موقعیت فیلدهای چاپ.",
+  "version": "1.27",
+  "notes": "نسخه ۱.۲۷: تنظیم قالب چاپ با CSS نسخه ۹ روی تصویر فعلی فاکتور؛ اصلاح موقعیت فیلدهای چاپ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
