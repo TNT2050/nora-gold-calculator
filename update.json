@@ -1,6 +1,6 @@
 {
-  "version": "1.23",
-  "notes": "نسخه ۱.۲۳: اصلاح به‌روزرسانی داخل برنامه؛ اتصال نسخه نصب‌شده، دریافت فایل APK، اعلان دانلود و باز کردن نصب‌کننده اندروید.",
+  "version": "1.24",
+  "notes": "نسخه ۱.۲۴: تنظیم جایگاه ستون عیار در قالب فاکتور و حفظ پس‌زمینه باکیفیت فاکتور؛ اصلاحات چاپ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
