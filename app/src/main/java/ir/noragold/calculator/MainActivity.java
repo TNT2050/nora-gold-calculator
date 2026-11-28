@@ -92,7 +92,7 @@ public class MainActivity extends Activity {
     }
 
     private class UpdateBridge {
-        @JavascriptInterface public String getVersion() { return BuildConfig.VERSION_NAME; }
+        @JavascriptInterface public String getVersion() { try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return "1.10"; } }
         @JavascriptInterface public void downloadApk(String url) {
             runOnUiThread(() -> startApkDownload(url));
         }
