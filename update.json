@@ -1,6 +1,6 @@
 {
-  "version": "1.18",
-  "notes": "نسخه ۱.۱۸: تنظیم دوباره موقعیت شماره فاکتور، تاریخ، خریدار و تلفن؛ بزرگ‌تر و پررنگ‌تر شدن فونت چاپ و PDF فاکتور اصلی.",
+  "version": "1.19",
+  "notes": "نسخه ۱.۱۹: اصلاح موقعیت فیلدهای فاکتور اصلی، تنظیم مبلغ کل و یادداشت مالیات، بهبود نمایش تلفن و اصلاح اندازه فونت چاپ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
