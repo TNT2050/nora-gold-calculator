@@ -1,6 +1,6 @@
 {
-  "version": "1.17",
-  "notes": "نسخه ۱.۱۷: درشت‌تر و پررنگ‌تر شدن فونت فاکتور اصلی در چاپ و PDF، بدون تغییر در چیدمان؛ افزایش عرض بخش مالیات برای جلوگیری از بریدگی متن.",
+  "version": "1.18",
+  "notes": "نسخه ۱.۱۸: تنظیم دوباره موقعیت شماره فاکتور، تاریخ، خریدار و تلفن؛ بزرگ‌تر و پررنگ‌تر شدن فونت چاپ و PDF فاکتور اصلی.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
