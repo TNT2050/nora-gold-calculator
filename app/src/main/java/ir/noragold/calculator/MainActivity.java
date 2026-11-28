@@ -17,6 +17,8 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.graphics.Color;
+import android.view.View;
+import android.widget.FrameLayout;
 import android.database.Cursor;
 import android.print.PrintManager;
 import android.print.PrintAttributes;
@@ -25,6 +27,7 @@ import android.print.PrintDocumentAdapter;
 public class MainActivity extends Activity {
     private WebView webView;
     private WebView printWebView;
+    private FrameLayout rootLayout;
     private DownloadManager downloadManager;
     private long activeDownloadId = -1L;
     private Uri pendingInstallUri;
@@ -86,7 +89,9 @@ public class MainActivity extends Activity {
                 return false;
             }
         });
-        setContentView(webView);
+        rootLayout = new FrameLayout(this);
+        rootLayout.addView(webView, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        setContentView(rootLayout);
         if (savedInstanceState == null) webView.loadUrl("file:///android_asset/index.html");
         else webView.restoreState(savedInstanceState);
     }
@@ -104,10 +109,13 @@ public class MainActivity extends Activity {
     private void startInvoicePrint(String html) {
         try {
             if (printWebView != null) {
+                if (rootLayout != null) rootLayout.removeView(printWebView);
                 printWebView.destroy();
                 printWebView = null;
             }
             printWebView = new WebView(this);
+            printWebView.setVisibility(View.INVISIBLE);
+            if (rootLayout != null) rootLayout.addView(printWebView, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
             printWebView.getSettings().setJavaScriptEnabled(false);
             printWebView.getSettings().setDefaultTextEncodingName("UTF-8");
             printWebView.setWebViewClient(new WebViewClient() {
@@ -204,7 +212,7 @@ public class MainActivity extends Activity {
     @Override protected void onDestroy() {
         if (receiverRegistered) { try { unregisterReceiver(downloadReceiver); } catch (Exception ignored) {} }
         if (webView != null) webView.destroy();
-        if (printWebView != null) printWebView.destroy();
+        if (printWebView != null) { if (rootLayout != null) rootLayout.removeView(printWebView); printWebView.destroy();
         super.onDestroy();
     }
 
