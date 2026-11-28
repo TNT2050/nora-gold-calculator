@@ -107,46 +107,94 @@ public class MainActivity extends Activity {
     }
 
     private void startInvoicePrint(String html) {
-        try {
-            if (html == null || html.trim().isEmpty()) {
-                showStatus("محتوای فاکتور برای چاپ خالی است");
-                return;
-            }
-            if (printWebView != null) {
-                printWebView.stopLoading();
-                printWebView.destroy();
-                printWebView = null;
-            }
-            // Use a dedicated, detached WebView for printing. Android's print
-            // framework renders it after onPageFinished; do not overlay the app UI.
-            final WebView printView = new WebView(this);
-            printWebView = printView;
-            printView.getSettings().setJavaScriptEnabled(false);
-            printView.getSettings().setDefaultTextEncodingName("UTF-8");
-            printView.setWebViewClient(new WebViewClient() {
-                @Override public void onPageFinished(WebView view, String url) {
-                    try {
-                        PrintManager manager = (PrintManager) getSystemService(Context.PRINT_SERVICE);
-                        if (manager == null) {
-                            showStatus("سرویس چاپ اندروید در دسترس نیست");
-                            return;
-                        }
-                        PrintDocumentAdapter adapter = view.createPrintDocumentAdapter("فاکتور نورا گلد");
-                        PrintAttributes attributes = new PrintAttributes.Builder()
-                            .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
-                            .build();
-                        manager.print("فاکتور نورا گلد", adapter, attributes);
-                        showStatus("پنجره چاپ باید باز شود؛ گزینه ذخیره PDF را انتخاب کنید");
-                    } catch (Exception printError) {
-                        showStatus("خطا در اجرای چاپ اندروید: " + printError.getClass().getSimpleName());
-                    }
+        runOnUiThread(() -> {
+            try {
+                if (html == null || html.trim().isEmpty()) {
+                    showStatus("محتوای فاکتور برای چاپ خالی است");
+                    android.widget.Toast.makeText(this, "فاکتور خالی است", android.widget.Toast.LENGTH_LONG).show();
+                    return;
                 }
-            });
-            printView.loadDataWithBaseURL(null, html, "text/html", "UTF-8", null);
-            showStatus("فاکتور برای چاپ بارگذاری شد");
-        } catch (Exception e) {
-            showStatus("خطا در آماده‌سازی چاپ: " + e.getClass().getSimpleName());
-        }
+                if (rootLayout == null) {
+                    showStatus("صفحه اصلی برنامه آماده نیست؛ دوباره وارد برنامه شوید");
+                    return;
+                }
+                if (printWebView != null) {
+                    rootLayout.removeView(printWebView);
+                    printWebView.stopLoading();
+                    printWebView.destroy();
+                    printWebView = null;
+                }
+
+                final WebView printView = new WebView(this);
+                printWebView = printView;
+                printView.setVisibility(View.INVISIBLE);
+                printView.setBackgroundColor(Color.WHITE);
+                printView.setLayerType(View.LAYER_TYPE_HARDWARE, null);
+                WebSettings printSettings = printView.getSettings();
+                printSettings.setJavaScriptEnabled(false);
+                printSettings.setDomStorageEnabled(false);
+                printSettings.setDefaultTextEncodingName("UTF-8");
+
+                rootLayout.addView(printView, new FrameLayout.LayoutParams(
+                    FrameLayout.LayoutParams.MATCH_PARENT,
+                    FrameLayout.LayoutParams.MATCH_PARENT
+                ));
+
+                final boolean[] printStarted = {false};
+                printView.setWebViewClient(new WebViewClient() {
+                    @Override public void onPageFinished(WebView view, String url) {
+                        if (printStarted[0]) return;
+                        printStarted[0] = true;
+                        // Let WebView finish layout and image decoding before handing it
+                        // to Android's print framework.
+                        view.postDelayed(() -> {
+                            try {
+                                if (isFinishing() || isDestroyed()) {
+                                    showStatus("برنامه هنگام آماده‌سازی چاپ بسته شد");
+                                    return;
+                                }
+                                PrintManager manager = (PrintManager) getSystemService(Context.PRINT_SERVICE);
+                                if (manager == null) {
+                                    showStatus("سرویس چاپ اندروید فعال نیست؛ از تنظیمات گوشی آن را بررسی کنید");
+                                    android.widget.Toast.makeText(MainActivity.this, "سرویس چاپ اندروید در دسترس نیست", android.widget.Toast.LENGTH_LONG).show();
+                                    return;
+                                }
+                                view.measure(
+                                    View.MeasureSpec.makeMeasureSpec(Math.max(1, rootLayout.getWidth()), View.MeasureSpec.EXACTLY),
+                                    View.MeasureSpec.makeMeasureSpec(Math.max(1, rootLayout.getHeight()), View.MeasureSpec.EXACTLY)
+                                );
+                                view.layout(0, 0, Math.max(1, rootLayout.getWidth()), Math.max(1, rootLayout.getHeight()));
+                                PrintDocumentAdapter adapter = view.createPrintDocumentAdapter("NoraGold-Invoice");
+                                PrintAttributes attributes = new PrintAttributes.Builder()
+                                    .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                                    .setResolution(new PrintAttributes.Resolution("nora", "Nora", 300, 300))
+                                    .setMinMargins(PrintAttributes.Margins.NO_MARGINS)
+                                    .build();
+                                manager.print("فاکتور نورا گلد", adapter, attributes);
+                                showStatus("پنجره چاپ اندروید در حال باز شدن است؛ برای PDF گزینه ذخیره به‌صورت PDF را انتخاب کنید");
+                            } catch (Exception e) {
+                                String reason = e.getClass().getSimpleName();
+                                showStatus("اجرای چاپ ناموفق بود: " + reason);
+                                android.widget.Toast.makeText(MainActivity.this, "خطای چاپ: " + reason, android.widget.Toast.LENGTH_LONG).show();
+                            }
+                        }, 700);
+                    }
+
+                    @Override public void onReceivedError(WebView view, WebResourceRequest request, android.webkit.WebResourceError error) {
+                        if (request.isForMainFrame()) {
+                            showStatus("بارگذاری فاکتور برای چاپ ناموفق بود");
+                            android.widget.Toast.makeText(MainActivity.this, "بارگذاری فاکتور ناموفق بود", android.widget.Toast.LENGTH_LONG).show();
+                        }
+                    }
+                });
+                printView.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null);
+                showStatus("در حال آماده‌سازی فاکتور برای چاپ…");
+            } catch (Exception e) {
+                String reason = e.getClass().getSimpleName();
+                showStatus("آماده‌سازی چاپ ناموفق بود: " + reason);
+                android.widget.Toast.makeText(this, "خطای آماده‌سازی چاپ: " + reason, android.widget.Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     private void startApkDownload(String url) {
