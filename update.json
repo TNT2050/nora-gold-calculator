@@ -1,6 +1,6 @@
 {
-  "version": "1.15",
-  "notes": "نسخه ۱.۱۵: رفع خطای تعریف‌نشدن تابع قالب‌بندی اعداد در چاپ PDF فاکتور اصلی مغازه؛ حفظ وزن‌های اعشاری تا سه رقم.",
+  "version": "1.16",
+  "notes": "نسخه ۱.۱۶: بزرگ‌تر شدن فونت متن‌ها و اطلاعات فاکتور اصلی مغازه در خروجی چاپ و PDF، با حفظ چیدمان فاکتور.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
