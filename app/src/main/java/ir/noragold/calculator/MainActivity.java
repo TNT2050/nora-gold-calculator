@@ -92,6 +92,7 @@ public class MainActivity extends Activity {
     }
 
     private class UpdateBridge {
+        @JavascriptInterface public String getVersion() { return BuildConfig.VERSION_NAME; }
         @JavascriptInterface public void downloadApk(String url) {
             runOnUiThread(() -> startApkDownload(url));
         }
@@ -108,6 +109,7 @@ public class MainActivity extends Activity {
             }
             printWebView = new WebView(this);
             printWebView.getSettings().setJavaScriptEnabled(false);
+            printWebView.getSettings().setDefaultTextEncodingName("UTF-8");
             printWebView.setWebViewClient(new WebViewClient() {
                 @Override public void onPageFinished(WebView view, String url) {
                     PrintManager manager = (PrintManager) getSystemService(Context.PRINT_SERVICE);
