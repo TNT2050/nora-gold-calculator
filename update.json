@@ -1,6 +1,6 @@
 {
-  "version": "1.20",
-  "notes": "نسخه ۱.۲۰: افزودن مبلغ کل به حروف فارسی، نمایش قیمت تابلو هر گرم در فاکتور، تنظیم فونت وزن و عیار و بهبود قالب چاپ/PDF.",
+  "version": "1.21",
+  "notes": "نسخه ۱.۲۱: اصلاح نمایش مبلغ کل به حروف فارسی در دو خط، بهبود جایگاه متن زیر کادر جمع کل و کاهش اندازه فونت چاپ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
