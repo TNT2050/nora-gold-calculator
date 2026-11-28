@@ -1,6 +1,6 @@
 {
-  "version": "1.14",
-  "notes": "نسخه ۱.۱۴: بهبود بارگذاری و چیدمان فاکتور اصلی پیش از ارسال به سرویس چاپ اندروید.",
+  "version": "1.15",
+  "notes": "نسخه ۱.۱۵: رفع خطای تعریف‌نشدن تابع قالب‌بندی اعداد در چاپ PDF فاکتور اصلی مغازه؛ حفظ وزن‌های اعشاری تا سه رقم.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
