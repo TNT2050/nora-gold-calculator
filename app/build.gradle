@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 32
-        versionName '1.32'
+        versionCode 33
+        versionName '1.33'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.32 hides explanatory notes and per-gram detail rows in world P/L
+// v1.33 keeps calculation targets in the DOM while hiding per-gram details
