@@ -1,6 +1,6 @@
 {
-  "version": "1.32",
-  "notes": "نسخه ۱.۳۲: حذف متن‌های توضیحی بخش اونس جهانی و مخفی‌سازی ردیف قیمت خرید هر گرم و قیمت تابلو هر گرم در محاسبه سود و زیان؛ فرمول اونس و دلار بدون تغییر.",
+  "version": "1.33",
+  "notes": "نسخه ۱.۳۳: اصلاح محاسبه سود و زیان؛ ردیف‌های جزئیات هر گرم مخفی هستند اما محاسبه فعال است. متن‌های توضیحی حذف شده‌اند و فرمول اونس و دلار بدون تغییر است.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
