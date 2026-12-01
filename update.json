@@ -1,6 +1,6 @@
 {
-  "version": "1.29",
-  "notes": "نسخه ۱.۲۹: نمایش ارقام مبلغ، وزن، تاریخ، شماره فاکتور و تلفن به انگلیسی؛ حفظ مبلغ به حروف فارسی.",
+  "version": "1.30",
+  "notes": "نسخه ۱.۳۰: افزودن محاسبه مستقل سود و زیان خرید آب‌شده در تب اونس جهانی؛ محاسبه اونس و دلار بدون تغییر.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
