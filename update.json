@@ -1,6 +1,6 @@
 {
-  "version": "1.30",
-  "notes": "نسخه ۱.۳۰: افزودن محاسبه مستقل سود و زیان خرید آب‌شده در تب اونس جهانی؛ محاسبه اونس و دلار بدون تغییر.",
+  "version": "1.31",
+  "notes": "نسخه ۱.۳۱: اصلاح ضریب مظنه تابلو به ۴٫۳۳۱۸ در محاسبه سود و زیان آب‌شده؛ فرمول اونس و دلار بدون تغییر.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
