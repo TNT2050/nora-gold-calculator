@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 31
-        versionName '1.31'
+        versionCode 32
+        versionName '1.32'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.31 corrects both melted-gold quote divisors to 4.3318
+// v1.32 hides explanatory notes and per-gram detail rows in world P/L
