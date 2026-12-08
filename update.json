@@ -1,6 +1,6 @@
 {
-  "version": "1.37",
-  "notes": "نسخه ۱.۳۷: هماهنگی اندازه و موقعیت عبارت پرداختی با ردیف کالا و مبلغ پرداختی با جمع کل، در نمایش و چاپ.",
+  "version": "1.38",
+  "notes": "نسخه ۱.۳۸: یکسان‌سازی وزن عبارت پرداختی با شرح کالا؛ اندازه و وزن مبلغ پرداختی با جمع کل هماهنگ است.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
