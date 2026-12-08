@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 38
-        versionName '1.38'
+        versionCode 39
+        versionName '1.39'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.38 matches paid label weight to item description rows; paid amount remains matched to grand total
+// v1.39 aligns paid label and amount with invoice item-row typography and positioning
