@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 33
-        versionName '1.33'
+        versionCode 34
+        versionName '1.34'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.33 keeps calculation targets in the DOM while hiding per-gram details
+// v1.34 removes saved shop invoice history
