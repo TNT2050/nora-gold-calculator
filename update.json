@@ -1,6 +1,6 @@
 {
-  "version": "1.33",
-  "notes": "نسخه ۱.۳۳: اصلاح محاسبه سود و زیان؛ ردیف‌های جزئیات هر گرم مخفی هستند اما محاسبه فعال است. متن‌های توضیحی حذف شده‌اند و فرمول اونس و دلار بدون تغییر است.",
+  "version": "1.34",
+  "notes": "نسخه ۱.۳۴: حذف بخش سوابق فاکتورهای مغازه و پاک‌سازی سوابق ذخیره‌شده قبلی؛ امکان صدور و چاپ فاکتور حفظ شده است.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
