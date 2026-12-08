@@ -1,6 +1,6 @@
 {
-  "version": "1.36",
-  "notes": "نسخه ۱.۳۶: درج عبارت پرداختی زیر ستون شرح کالا و مبلغ پرداخت‌شده زیر کادر مبلغ کل، هر دو داخل کادرهای فاکتور.",
+  "version": "1.37",
+  "notes": "نسخه ۱.۳۷: هماهنگی اندازه و موقعیت عبارت پرداختی با ردیف کالا و مبلغ پرداختی با جمع کل، در نمایش و چاپ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
