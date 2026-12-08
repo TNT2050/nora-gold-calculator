@@ -1,6 +1,6 @@
 {
-  "version": "1.35",
-  "notes": "نسخه ۱.۳۵: نمایش مبلغ پرداختی، مانده بدهی و روش پرداخت روی فاکتور چاپی؛ سایر محاسبات و قالب فاکتور حفظ شده است.",
+  "version": "1.36",
+  "notes": "نسخه ۱.۳۶: درج عبارت پرداختی زیر ستون شرح کالا و مبلغ پرداخت‌شده زیر کادر مبلغ کل، هر دو داخل کادرهای فاکتور.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
