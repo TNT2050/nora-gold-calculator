@@ -1,6 +1,6 @@
 {
-  "version": "1.34",
-  "notes": "نسخه ۱.۳۴: حذف بخش سوابق فاکتورهای مغازه و پاک‌سازی سوابق ذخیره‌شده قبلی؛ امکان صدور و چاپ فاکتور حفظ شده است.",
+  "version": "1.35",
+  "notes": "نسخه ۱.۳۵: نمایش مبلغ پرداختی، مانده بدهی و روش پرداخت روی فاکتور چاپی؛ سایر محاسبات و قالب فاکتور حفظ شده است.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
