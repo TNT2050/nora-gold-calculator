@@ -1,6 +1,6 @@
 {
-  "version": "1.39",
-  "notes": "نسخه ۱.۳۹: هم‌ترازسازی عبارت و مبلغ پرداختی با ردیف‌های فاکتور؛ اندازه هر دو در چاپ ۱۴ پوینت است.",
+  "version": "1.40",
+  "notes": "نسخه ۱.۴۰: انتقال عبارت و مبلغ پرداختی به ردیف دوم فاکتور (top:38.0%).",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
