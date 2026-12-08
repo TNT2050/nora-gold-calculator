@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 35
-        versionName '1.35'
+        versionCode 36
+        versionName '1.36'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.35 prints paid amount, remaining balance and payment method on shop invoices
+// v1.36 positions the paid label below the item description and the paid amount below the invoice grand total
