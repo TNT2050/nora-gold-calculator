@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 45
-        versionName '1.45'
+        versionCode 46
+        versionName '1.46'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.45 calculates USD and AED outputs independently and removes the dashboard footer note
+// v1.46 displays live global XAU/USD, XAU/AED and USD/AED rates
