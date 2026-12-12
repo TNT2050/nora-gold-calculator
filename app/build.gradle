@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 42
-        versionName '1.42'
+        versionCode 43
+        versionName '1.43'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.41 adds global gold spot dashboard and karat pricing
+// v1.43 displays only 18k gold price in USD and AED
