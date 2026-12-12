@@ -1,6 +1,6 @@
 {
-  "version": "1.41",
-  "notes": "نسخه ۱.۴۱: افزودن رادار جهانی طلا، دریافت نرخ آنلاین اونس، محاسبه قیمت عیارهای ۲۴ تا ۶، کیلوگرم، تولا، Spread و اجرت.",
+  "version": "1.42",
+  "notes": "نسخه ۱.۴۲: افزودن نرخ مستقل دلار و درهم به بخش اونس جهانی و محاسبه قیمت گرم ۱۸ عیار و ارزش اونس به تومان با هر دو نرخ.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
