@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 46
-        versionName '1.46'
+        versionCode 47
+        versionName '1.47'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.46 displays live global XAU/USD, XAU/AED and USD/AED rates
+// v1.47 displays live global XAU/USD, XAU/AED and USD/AED rates
