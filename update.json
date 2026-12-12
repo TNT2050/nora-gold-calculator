@@ -1,6 +1,6 @@
 {
-  "version": "1.40",
-  "notes": "نسخه ۱.۴۰: انتقال عبارت و مبلغ پرداختی به ردیف دوم فاکتور (top:38.0%).",
+  "version": "1.41",
+  "notes": "نسخه ۱.۴۱: افزودن رادار جهانی طلا، دریافت نرخ آنلاین اونس، محاسبه قیمت عیارهای ۲۴ تا ۶، کیلوگرم، تولا، Spread و اجرت.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
