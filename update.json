@@ -1,6 +1,6 @@
 {
-  "version": "1.46",
-  "notes": "نسخه ۱.۴۶: نمایش هم‌زمان اونس جهانی به دلار و درهم و نرخ جهانی تبدیل دلار/درهم هنگام دریافت نرخ آنلاین.",
+  "version": "1.47",
+  "notes": "نسخه ۱.۴۷: حاشیه قرمز واضح‌تر برای باکس‌های ورودی؛ سایر قابلیت‌ها بدون تغییر.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
