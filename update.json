@@ -1,6 +1,6 @@
 {
-  "version": "1.43",
-  "notes": "نسخه ۱.۴۳: نمایش فقط قیمت هر گرم طلای ۱۸ عیار به دلار و درهم؛ حذف نمایش سایر عیارها و خروجی‌های اضافی.",
+  "version": "1.44",
+  "notes": "نسخه ۱.۴۴: محاسبه قیمت هر گرم طلای ۱۸ عیار به تومان با نرخ دلار و درهمی که کاربر وارد می‌کند.",
   "apkUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest/download/app-debug.apk",
   "releaseUrl": "https://github.com/TNT2050/nora-gold-calculator/releases/latest"
 }
