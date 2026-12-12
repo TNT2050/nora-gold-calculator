@@ -19,8 +19,8 @@ android {
         applicationId 'ir.noragold.calculator'
         minSdk 23
         targetSdk 35
-        versionCode 43
-        versionName '1.43'
+        versionCode 44
+        versionName '1.44'
     }
 
     buildTypes {
@@ -30,4 +30,4 @@ android {
     }
 }
 
-// v1.43 displays only 18k gold price in USD and AED
+// v1.44 calculates 18k gold price in toman using USD and AED rates
